@@ -6,6 +6,6 @@ Halaman download resmi aplikasi **Lapak NUsantara**, marketplace warga Nahdliyyi
 
 ⬇ **Download APK langsung:** https://github.com/bastian57/lapak-nusantara-rilis/raw/main/lapak-nusantara.apk
 
-Versi saat ini: **2.1.0** (Android, ±16 MB, gratis)
+Versi saat ini: **2.2.2** (Android, ±16 MB, gratis)
 
 Apk by DAFTECH.ID (Oki Faizal). Aplikasi komunitas warga Nahdliyyin — bukan aplikasi resmi PBNU.
